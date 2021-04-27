@@ -1,6 +1,6 @@
 **POST /create-game**
 
-Params: none
+Params: `None`
 
 Returns:
 - `User Id`
