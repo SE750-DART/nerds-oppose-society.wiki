@@ -5,7 +5,7 @@
 **Params:** `None`
 
 **Returns:**
-- `**201:** User Id`
+- `201: User Id`
 
 ## POST `/join-game`
 
@@ -15,7 +15,7 @@ Description: Joins an existing game and assigns the User as a player returning t
 - `Game Code`
 
 **Returns:**
-- `**201:** User Id`
+- `201: User Id`
 
 ## POST `/init-user`
 
@@ -24,7 +24,7 @@ Description: Joins an existing game and assigns the User as a player returning t
 **Params:**
 - `User Id`
 - `Nickname`
-- `**The Man™** attribute`
+- `The Man™ attribute`
 
 **Returns:**
-- `**200**`
+- `200`
