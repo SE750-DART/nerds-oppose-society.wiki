@@ -3,5 +3,4 @@
 Params: none
 
 Returns:
-
 - `User Id`
