@@ -1,4 +1,4 @@
-**POST /create-game**
+## POST `/create-game`
 
 Params: `None`
 
