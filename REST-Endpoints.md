@@ -1,6 +1,6 @@
 ## POST `/create-game`
 
-**Description:** Creates a new game and assigns the User to that game as the host returning their User ID.
+**Description:** Creates a new game and returns its `Game Code`.
 
 **Params:** `None`
 
@@ -16,17 +16,18 @@
 - `Game Code`
 
 **Returns:**
-- `200` - Valid
+- `204` - Valid
 - `404` - Invalid
 - `500` - Error
 
-## POST `/create-user`
+## POST `/create-player`
 
-Description: Joins an existing game and assigns the User as a player returning their User ID.
+Description: Creates a player for an existing `Game Code` and returns their `Player ID`.
 
 **Params:**
+- `Game Code`
 - `Nickname`
 
 **Returns:**
-- `201: User Id` - Created
+- `201: Player Id` - Created
 - `500` - Error
