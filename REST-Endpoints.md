@@ -4,7 +4,7 @@
 
 **Params:** `None`
 
-**Reuturns:**
+**Returns:**
 - `201: Game Code` - Created
 - `500` - Error
 
