@@ -20,7 +20,7 @@
 - `404` - Invalid
 - `500` - Error
 
-## POST `/join-game`
+## POST `/create-user`
 
 Description: Joins an existing game and assigns the User as a player returning their User ID.
 
