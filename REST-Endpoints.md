@@ -4,27 +4,29 @@
 
 **Params:** `None`
 
+**Reuturns:**
+- `201: Game Code` - Created
+- `500` - Error
+
+## GET `/validate-game`
+
+**Description:** Validates the game code to ensure it exists and has not expired
+
+**Params:**
+- `Game Code`
+
 **Returns:**
-- `201: User Id`
+- `200` - Valid
+- `404` - Invalid
+- `500` - Error
 
 ## POST `/join-game`
 
 Description: Joins an existing game and assigns the User as a player returning their User ID.
 
 **Params:**
-- `Game Code`
-
-**Returns:**
-- `201: User Id`
-
-## POST `/init-user`
-
-**Description:** Initialises the Users nickname and attribute that determines if they're **The Man™**
-
-**Params:**
-- `User Id`
 - `Nickname`
-- `The Man™ attribute`
 
 **Returns:**
-- `200`
+- `201: User Id` - Created
+- `500` - Error
