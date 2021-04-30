@@ -6,6 +6,8 @@
 
 ## Server-emitted
 
-### `route:lobby`
+### `route:lobby`:
+- players: Player[]
+- settings: {name: string, value: any}
 
 ## Client-emitted
