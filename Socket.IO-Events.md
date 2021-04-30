@@ -1,3 +1,11 @@
-## Server
+# Client-emitted
 
-### `connected`
+### On `connected`
+
+# Lobby
+
+## Server-emitted
+
+### `route:lobby'
+
+## Client-emitted
