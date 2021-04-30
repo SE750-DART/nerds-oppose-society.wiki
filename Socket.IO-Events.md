@@ -1,13 +1,15 @@
 # Client-emitted
 
-### On `connected`
+### `connected`
+
+### `disconnect`
 
 # Lobby
 
-## Server-emitted
+## Server emitted:
 
 ### `route:lobby`:
-- players: Player[]
-- settings: {name: string, value: any}
+- `players: Player[]`
+- `settings: {scoreToWin: number, roundLimit: number, blankCards: boolean}`
 
 ## Client-emitted
