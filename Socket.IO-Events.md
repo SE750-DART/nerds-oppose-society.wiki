@@ -1,11 +1,13 @@
 # Lifecycle
 
 ### `connected`:
+Player has connected to Socket.IO. Behaviour depends on game state:
+- In lobby, the player will join the game, nominated host if they are first.
 
 ### `disconnect`:
 Player has disconnected from Socket.IO. Behaviour depends on game state:
-- In lobby, player should be deleted from the game, triggering `lobby:remove-player` for existing players. If they are the host, the next most recent player should be nominated host, triggering .
-- In game, player will persist in the game allowing them to resume at a later point (however will have missed out on some rounds). 
+- In lobby, player will be deleted from the game, triggering `lobby:remove-player` for existing players. If they are the host, the next most historic player will be nominated host.
+- In game, player will persist in the game allowing them to resume at a later point (however will have missed out on some rounds). If the player is The Man the round
 
 # Lobby
 
@@ -22,12 +24,9 @@ Inform the client of a new player. Contains the following arg:
 - `player: string`
 
 ### `lobby:remove-player`:
-Inform the client that a player has left the game. Contains the following arg:
+Inform the client that a player has left the game. If the player was the host a new host is specified. Contains the following arg:
 - `player: string`
-
-### `lobby:new-host`:
-Inform the client that a new host has been elected. Contains the following arg:
-- `host: string`
+- `new-host?: string`
 
 ## Client-emitted
 
