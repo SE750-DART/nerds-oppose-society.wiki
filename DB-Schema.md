@@ -2,8 +2,14 @@
 
 ```
 {
-  gameCode: String,
+  gameCode: {
+    type: String,
+    unique: true
+    required: true
+  }
   settings: [SettingsSchema],
+  setups: [String],
+  punchlines: [String],
   
 }
 ```
