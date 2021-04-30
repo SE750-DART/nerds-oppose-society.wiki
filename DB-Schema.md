@@ -1,6 +1,18 @@
-# Game Schema
+# GameSchema
+
 ```
 {
-  gameCode: String
-  settings: [{
+  gameCode: String,
+  settings: [SettingsSchema],
+  
+}
+```
+
+## SettingsSchema
+
+```
+{
+  roundLimit: Number,
+  blankCards: Boolean,
+}
 ```
