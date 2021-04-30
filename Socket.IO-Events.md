@@ -1,8 +1,8 @@
-# Client-emitted
+# Lifecycle
 
-### `connected`
+### `connected`:
 
-### `disconnect`
+### `disconnect`:
 
 # Lobby
 
