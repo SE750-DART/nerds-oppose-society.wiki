@@ -6,6 +6,6 @@
 
 ## Server-emitted
 
-### `route:lobby'
+### `route:lobby`
 
 ## Client-emitted
