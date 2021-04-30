@@ -6,8 +6,8 @@ Player has connected to Socket.IO. Behaviour depends on game state:
 
 ### `disconnect`:
 Player has disconnected from Socket.IO. Behaviour depends on game state:
-- In lobby, player will be deleted from the game, triggering `lobby:remove-player` for existing players. If they are the host, the next most historic player will be nominated host.
-- In game, player will persist in the game allowing them to resume at a later point (however will have missed out on some rounds). If the player is The Man the round
+- In lobby, the player will be deleted from the game, triggering `lobby:remove-player` for existing players. If they are the host, the next most historic player will be nominated host.
+- In game, the player will persist in the game allowing them to resume at a later point (however will have missed out on some rounds). If the player is The Man the round will be invalidated 
 
 # Lobby
 
