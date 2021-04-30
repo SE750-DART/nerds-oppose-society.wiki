@@ -2,7 +2,8 @@
 
 ### `connected`:
 Player has connected to Socket.IO. Behaviour depends on game state:
-- In lobby, the player will join the game, nominated host if they are first.
+- In lobby, the player will join the game, nominated host if they are first to join.
+- In game, the player will join the game
 
 ### `disconnect`:
 Player has disconnected from Socket.IO. Behaviour depends on game state:
