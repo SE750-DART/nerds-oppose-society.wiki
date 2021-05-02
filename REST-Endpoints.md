@@ -6,7 +6,7 @@
 
 **Returns:**
 - `201: Game Code` - Created
-- `500` - Error
+- `500` - Server Error
 
 ## GET `/game/validate`
 
@@ -18,7 +18,7 @@
 **Returns:**
 - `204` - Valid
 - `404` - Invalid
-- `500` - Error
+- `500` - Server Error
 
 ## POST `/player/create`
 
