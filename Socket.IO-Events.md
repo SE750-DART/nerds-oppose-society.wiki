@@ -1,6 +1,6 @@
 # Lifecycle
 
-## Client emitted:
+## Client emitted
 
 ### `connected`:
 Player has connected to Socket.IO. Behaviour depends on game state:
@@ -14,7 +14,7 @@ Player has disconnected from Socket.IO. Behaviour depends on game state:
 - In lobby, the player will be deleted from the game, triggering `players:remove` for existing players. If they are the host, a new host will be nominated at `host:new`
 - In game, the player will persist in the game allowing them to resume at a later point (however will have missed out on some rounds). If the player is The Man the round will be invalidated 
 
-## Server emitted:
+## Server emitted
 
 ### `navigate`:
 Direct the client to a route. Contains the following arg:
@@ -36,16 +36,20 @@ Inform the client of a new player with score of 0. Contains the following arg:
 Inform the client that a player has left the lobby. Contains the following arg:
 - `player: string`
 
-
+### `settings:set`:
+Inform the client to set all existing settings. Contains the following arg:
 - `settings: {maxPlayers: number, roundLimit: number}`
 
-# Lobby
+### `settings:update`:
+Inform the client to update an existing setting. Contains the following arg:
+- `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
+- `value: number`
 
-## Server emitted:
+# Lobby
 
 ## Client-emitted
 
 ### `setting:set`:
 Inform the server of a new setting. Can only be performed by the host. Contains the following arg:
 - `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
-- `maxPlayers: number`
+- `value: number`
