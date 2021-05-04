@@ -40,7 +40,7 @@ Inform the client that a player has left the lobby. Contains the following arg:
 
 ## Client emitted
 
-### `setting:update`:
+### `settings:update`:
 Inform the server of a new setting. Can only be performed by the host. Contains the following arg:
 - `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
 - `value: number`
