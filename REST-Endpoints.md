@@ -13,7 +13,9 @@
 **Description:** Validates the game code to ensure it exists and has not expired
 
 **Params:**
-- `Game Code`
+- `gameCode`
+
+**Syntax:** `/game/validate?gameCode=<game code>`
 
 **Returns:**
 - `204` - Valid
@@ -25,8 +27,10 @@
 Description: Creates a player for an existing `Game Code` and returns their `Player ID`.
 
 **Params:**
-- `Game Code`
-- `Nickname`
+- `gameCode`
+- `nickname`
+
+**Syntax:** `POST /player/create?gameCode=<game code>&nickname=<player nickname>`
 
 **Returns:**
 - `201: Player Id` - Created
