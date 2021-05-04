@@ -23,7 +23,7 @@ A new player has been designated as the host
 Direct the client to route to the lobby. Contains the following args:
 - `players: string[]`
 - `host: string`
-- `settings: {scoreToWin: number, roundLimit: number, blankCards: boolean}`
+- `settings: {maxPlayers: number, roundLimit: number}`
 
 # Lobby
 
