@@ -24,21 +24,24 @@ A new player has been designated as the host. Contains the following arg:
 Direct the client to a route. Contains the following arg:
 - `state: string`
 
-- `players: string[]`
 - `host: string`
 - `settings: {maxPlayers: number, roundLimit: number}`
 
-# Lobby
-
-## Server emitted:
+### `players:set`:
+Inform the client to set all existing players. Contains the following arg:
+- `players: {nickname: string, score: int}`
 
 ### `players:add`:
-Inform the client of a new player. Contains the following arg:
+Inform the client of a new player with score of 0. Contains the following arg:
 - `nickname: string`
 
 ### `players:remove`:
 Inform the client that a player has left the lobby. Contains the following arg:
 - `player: string`
+
+# Lobby
+
+## Server emitted:
 
 ## Client-emitted
 
