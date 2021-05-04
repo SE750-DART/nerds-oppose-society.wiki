@@ -17,7 +17,8 @@ Player has disconnected from Socket.IO. Behaviour depends on game state:
 ## Server emitted:
 
 ### `host:new`:
-A new player has been designated as the host
+A new player has been designated as the host. Contains the following arg:
+- `nickname: string`
 
 ### `navigate:lobby`:
 Direct the client to route to the lobby. Contains the following args:
