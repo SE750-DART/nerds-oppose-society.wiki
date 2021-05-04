@@ -7,7 +7,7 @@ Player has connected to Socket.IO. Behaviour depends on game state:
 - Informs other players that this player has joined
 
 ### `disconnecting`:
-Server has begun the process of disconnecting a player. 
+Server has begun the process of disconnecting a player. This is used by the server to allocate a new host before the previous host has left.
 
 ### `disconnect`:
 Player has disconnected from Socket.IO. Behaviour depends on game state:
