@@ -20,8 +20,10 @@ Player has disconnected from Socket.IO. Behaviour depends on game state:
 A new player has been designated as the host. Contains the following arg:
 - `nickname: string`
 
-### `navigate:lobby`:
-Direct the client to route to the lobby. Contains the following args:
+### `navigate`:
+Direct the client to a route. Contains the following arg:
+- `state: string`
+
 - `players: string[]`
 - `host: string`
 - `settings: {maxPlayers: number, roundLimit: number}`
