@@ -49,7 +49,7 @@ Inform the client to update an existing setting. Contains the following arg:
 
 ## Client-emitted
 
-### `setting:set`:
+### `setting:update`:
 Inform the server of a new setting. Can only be performed by the host. Contains the following arg:
 - `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
 - `value: number`
