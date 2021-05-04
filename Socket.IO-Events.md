@@ -1,17 +1,23 @@
 # Lifecycle
 
+## Client emitted:
+
 ### `connected`:
 Player has connected to Socket.IO. Behaviour depends on game state:
 - Informs other players that this player has joined
 
+### `disconnecting`:
+Server has begun the process of disconnecting a player. 
+
 ### `disconnect`:
 Player has disconnected from Socket.IO. Behaviour depends on game state:
-- In lobby, the player will be deleted from the game, triggering `lobby:remove-player` for existing players. If they are the host, the next most historic player will be nominated host.
+- In lobby, the player will be deleted from the game, triggering `players:remove` for existing players. If they are the host, a new host will be nominated at `host:new`
 - In game, the player will persist in the game allowing them to resume at a later point (however will have missed out on some rounds). If the player is The Man the round will be invalidated 
 
-# Lobby
-
 ## Server emitted:
+
+### `host:new`:
+A new player has been designated as the host
 
 ### `navigate:lobby`:
 Direct the client to route to the lobby. Contains the following args:
@@ -19,15 +25,24 @@ Direct the client to route to the lobby. Contains the following args:
 - `host: string`
 - `settings: {scoreToWin: number, roundLimit: number, blankCards: boolean}`
 
+# Lobby
+
+## Server emitted:
+
 ### `players:add`:
 Inform the client of a new player. Contains the following arg:
 - `nickname: string`
 
-### `lobby:remove-player`:
-Inform the client that a player has left the game. If the player was the host a new host is specified. Contains the following arg:
+### `players:remove`:
+Inform the client that a player has left the lobby. Contains the following arg:
 - `player: string`
-- `new-host?: string`
 
 ## Client-emitted
 
-### `lobby:
+### `setting:max-players`:
+Inform the server of a new max player setting. Can only be performed by the host. Contains the following arg:
+- `maxPlayers: number`
+
+### `setting:round-limit`:
+Inform the server of a new round limit setting. Can only be performed by the host. Contains the following arg:
+- `roundLimit: number`
