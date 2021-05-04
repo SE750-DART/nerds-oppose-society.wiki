@@ -15,7 +15,7 @@
 **Params:**
 - `gameCode`
 
-**Syntax:** `/game/validate?gameCode=<game code>`
+**Syntax:** `GET /game/validate?gameCode=<game code>`
 
 **Returns:**
 - `204` - Valid
