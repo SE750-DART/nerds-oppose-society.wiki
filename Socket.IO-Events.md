@@ -18,7 +18,7 @@ Player has disconnected from Socket.IO. Behaviour depends on game state:
 
 ### `navigate`:
 Direct the client to a route. Contains the following arg:
-- `state: string`
+- `state: State (LOBBY, ROUND, etc.)`
 
 ### `host`:
 Informs the client a new host has been nominated. Contains the following arg:
