@@ -24,7 +24,7 @@ Direct the client to a route. Contains the following arg:
 Informs the client a new host has been nominated. Contains the following arg:
 - `nickname: string`
 
-### `players:intial`:
+### `players:initial`:
 Inform the client to intialise all existing players. Contains the following arg:
 - `players: {nickname: string, score: int}`
 
