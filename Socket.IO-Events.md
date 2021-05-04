@@ -24,8 +24,8 @@ Direct the client to a route. Contains the following arg:
 Informs the client a new host has been nominated. Contains the following arg:
 - `nickname: string`
 
-### `players:set`:
-Inform the client to set all existing players. Contains the following arg:
+### `players:intial`:
+Inform the client to intialise all existing players. Contains the following arg:
 - `players: {nickname: string, score: int}`
 
 ### `players:add`:
@@ -47,8 +47,8 @@ Inform the server of a new setting. Can only be performed by the host. Contains 
 
 ## Server emitted
 
-### `settings:set`:
-Inform the client to set all existing settings. Contains the following arg:
+### `settings:intitial`:
+Inform the client to initialise all existing settings. Contains the following arg:
 - `settings: {maxPlayers: number, roundLimit: number}`
 
 ### `settings:update`:
