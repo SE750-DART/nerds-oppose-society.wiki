@@ -16,16 +16,13 @@ Player has disconnected from Socket.IO. Behaviour depends on game state:
 
 ## Server emitted:
 
-### `host:new`:
-A new player has been designated as the host. Contains the following arg:
-- `nickname: string`
-
 ### `navigate`:
 Direct the client to a route. Contains the following arg:
 - `state: string`
 
-- `host: string`
-- `settings: {maxPlayers: number, roundLimit: number}`
+### `host`:
+Informs the client a new host has been nominated. Contains the following arg:
+- `nickname: string`
 
 ### `players:set`:
 Inform the client to set all existing players. Contains the following arg:
@@ -39,16 +36,16 @@ Inform the client of a new player with score of 0. Contains the following arg:
 Inform the client that a player has left the lobby. Contains the following arg:
 - `player: string`
 
+
+- `settings: {maxPlayers: number, roundLimit: number}`
+
 # Lobby
 
 ## Server emitted:
 
 ## Client-emitted
 
-### `setting:max-players`:
-Inform the server of a new max player setting. Can only be performed by the host. Contains the following arg:
+### `setting:set`:
+Inform the server of a new setting. Can only be performed by the host. Contains the following arg:
+- `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
 - `maxPlayers: number`
-
-### `setting:round-limit`:
-Inform the server of a new round limit setting. Can only be performed by the host. Contains the following arg:
-- `roundLimit: number`
