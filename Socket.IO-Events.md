@@ -36,6 +36,17 @@ Inform the client of a new player with score of 0. Contains the following arg:
 Inform the client that a player has left the lobby. Contains the following arg:
 - `player: string`
 
+# Lobby
+
+## Client emitted
+
+### `setting:update`:
+Inform the server of a new setting. Can only be performed by the host. Contains the following arg:
+- `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
+- `value: number`
+
+## Server emitted
+
 ### `settings:set`:
 Inform the client to set all existing settings. Contains the following arg:
 - `settings: {maxPlayers: number, roundLimit: number}`
@@ -45,11 +56,3 @@ Inform the client to update an existing setting. Contains the following arg:
 - `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
 - `value: number`
 
-# Lobby
-
-## Client-emitted
-
-### `setting:update`:
-Inform the server of a new setting. Can only be performed by the host. Contains the following arg:
-- `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
-- `value: number`
