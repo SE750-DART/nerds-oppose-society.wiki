@@ -19,9 +19,9 @@ Direct the client to route to the lobby. Contains the following args:
 - `host: string`
 - `settings: {scoreToWin: number, roundLimit: number, blankCards: boolean}`
 
-### `lobby:new-player`:
+### `players:add`:
 Inform the client of a new player. Contains the following arg:
-- `player: string`
+- `nickname: string`
 
 ### `lobby:remove-player`:
 Inform the client that a player has left the game. If the player was the host a new host is specified. Contains the following arg:
