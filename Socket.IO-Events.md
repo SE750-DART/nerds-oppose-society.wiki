@@ -6,6 +6,11 @@
 Player has connected to Socket.IO. Behaviour depends on game state:
 - Informs other players that this player has joined
 
+> Note: In order to connect, the client must provide `auth` to Socket.IO with the following keys:
+- `gameCode`
+- `playerId`
+- `token`
+
 ### `disconnecting`:
 Server has begun the process of disconnecting a player. This is used by the server to allocate a new host before the previous host has left.
 
