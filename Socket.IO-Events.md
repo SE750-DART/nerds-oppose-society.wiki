@@ -69,9 +69,23 @@ Inform the server of the players punchlines the host is currently viewing. Conta
 - `index: number`
 
 ### `round:host-choose`:
-Inform he server of the players punchlines the host has chosen as the winner. Contains the following arg:
+Inform the server of the players punchlines the host has chosen as the winner. Contains the following arg:
 - `punchlines: string[]`
 
 ## Server emitted
 
-### `round:
+### `round:increment-players-chosen`
+Inform the client another player has chosen a punchline for the current round. Contains no args.
+
+### `round:chosen-punchlines`
+Inform the client of punchlines chosen by all players in the current round. Contains the following arg:
+- `punchlines: string[][]`
+
+### `round:host-view`
+Inform the client of the index of all players punchline the host is currently viewing. Contains the following arg:
+- `index: number`
+
+### `round:winner`
+Inform all clients of the winner of the current round. Contains the following args:
+- `winningPlayerId: string`
+- `winningPunchlines: []`
