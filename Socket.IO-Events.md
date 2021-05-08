@@ -72,6 +72,9 @@ Inform the client to update an existing setting. Contains the following args:
 
 ## Client emitted
 
+#### `round:host-begin`:
+Inform the server that the host has begun the round. Contains no args.
+
 #### `round:player-choose`:
 Inform the server of the punchlines the player has chosen. Contains the following arg:
 - `punchline: string[]`
@@ -83,6 +86,9 @@ Inform the server of the players punchlines the host is currently viewing. Conta
 #### `round:host-choose`:
 Inform the server of the players punchlines the host has chosen as the winner. Contains the following arg:
 - `punchlines: string[]`
+
+#### `round:host-next`:
+Inform the server that the host is ready to proceed to the next round. Contains no args.
 
 ## Server emitted
 
