@@ -52,7 +52,26 @@ Inform the client to initialise all existing settings. Contains the following ar
 - `settings: {maxPlayers: number, roundLimit: number}`
 
 ### `settings:update`:
-Inform the client to update an existing setting. Contains the following arg:
+Inform the client to update an existing setting. Contains the following args:
 - `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
 - `value: number`
 
+# Round
+
+## Client emitted
+
+### `round:player-choose`:
+Inform the server of the punchlines the player has chosen. Contains the following arg:
+- `punchline: string[]`
+
+### `round:host-view`:
+Inform the server of the players punchlines the host is currently viewing. Contains the following arg:
+- `index: number`
+
+### `round:host-choose`:
+Inform he server of the players punchlines the host has chosen as the winner. Contains the following arg:
+- `punchlines: string[]`
+
+## Server emitted
+
+### `round:
