@@ -41,6 +41,10 @@ Inform the client of a new player with score of 0. Contains the following arg:
 Inform the client that a player has left the lobby. Contains the following arg:
 - `player: string`
 
+#### `punchlines:add`:
+Inform the client of what punchlines to add for a client. Contains the following arg:
+- `punchlines: string[]`
+
 # Lobby
 
 ## Client emitted
