@@ -82,6 +82,14 @@ Inform the server of the players punchlines the host has chosen as the winner. C
 
 ## Server emitted
 
+#### `round:number`
+Inform the client of the current round number. Contains the following arg:
+- `roundNumber: number`
+
+#### `round:setup`
+Inform the client fo the current setup. Contains the following arg:
+- `setup: { setup: string, type: PICK_ONE | PICK_TWO | DRAW_TWO_PICK_THREE }`
+
 #### `round:increment-players-chosen`
 Inform the client another player has chosen a punchline for the current round. Contains no args.
 
