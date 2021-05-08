@@ -45,6 +45,9 @@ Inform the client that a player has left the lobby. Contains the following arg:
 
 ## Client emitted
 
+#### `start`:
+Starts the game with the host being *The Man* for the first round. No args.
+
 #### `settings:update`:
 Inform the server of a new setting. Can only be performed by the host. Contains the following arg:
 - `setting: SettingType (MAX_PLAYER, ROUND_LIMIT)`
