@@ -91,7 +91,7 @@ Inform the client fo the current setup. Contains the following arg:
 - `setup: { setup: string, type: PICK_ONE | PICK_TWO | DRAW_TWO_PICK_THREE }`
 
 #### `round:increment-players-chosen`
-Inform the client another player has chosen a punchline for the current round. Contains no args.
+Inform the client that another player has chosen their punchline(s) for the current round. Contains no args.
 
 #### `round:chosen-punchlines`
 Inform the client of punchlines chosen by all players in the current round. Contains the following arg:
