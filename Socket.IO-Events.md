@@ -6,7 +6,7 @@
 Player has connected to Socket.IO. Behaviour depends on game state:
 - Informs other players that this player has joined
 
-> Note: In order to connect, the client must provide `auth` to Socket.IO with the following keys:
+> Note: In order to connect, the client must provide `auth` to Socket.IO. This is detailed in the [Socket.IO docs](https://socket.io/docs/v4/client-initialization/#auth). The the following keys are required:
 - `gameCode`
 - `playerId`
 - `token`
