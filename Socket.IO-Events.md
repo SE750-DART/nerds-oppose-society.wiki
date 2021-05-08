@@ -2,7 +2,7 @@
 
 ## Client emitted
 
-### `connected`:
+#### `connected`:
 Player has connected to Socket.IO. Behaviour depends on game state:
 - Informs other players that this player has joined
 
