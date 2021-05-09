@@ -114,4 +114,4 @@ Inform the client of the index of all players punchline the host is currently vi
 #### `round:winner`
 Inform all clients of the winner of the current round. Contains the following args:
 - `winningPlayerId: string`
-- `winningPunchlines: []`
+- `winningPunchlines: string[]`
