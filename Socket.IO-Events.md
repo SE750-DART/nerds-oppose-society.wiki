@@ -97,7 +97,7 @@ Inform the client of the current round number. Contains the following arg:
 - `roundNumber: number`
 
 #### `round:setup`
-Inform the client fo the current setup. Contains the following arg:
+Inform the client of the current setup. Contains the following arg:
 - `setup: { setup: string, type: PICK_ONE | PICK_TWO | DRAW_TWO_PICK_THREE }`
 
 #### `round:increment-players-chosen`
